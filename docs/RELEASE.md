@@ -4,6 +4,19 @@
 
 ## 1. Versionと公開方針
 
+Sarackは厳密なSemVer準拠を前提とせず、利用者にとっての変更規模と影響に基づいて `X.Y.Z` を決定する。
+
+| 区分 | 採番基準 | 例 |
+| --- | --- | --- |
+| Major (X) | 大規模な機能拡張、基本設計の刷新、製品としての大きな節目 | Nerd Fonts対応の初回導入 |
+| Minor (Y) | 既存の基本設計内での機能・利便性の拡張 | インストーラーや配布経路の追加 |
+| Patch (Z) | 既存設計・互換性を維持した保守、修正 | 上流フォント更新への追随、不具合修正、軽微な字形補正 |
+
+- 上流のversion増分をSarackのversionへそのまま反映せず、Sarack側の変更内容で判断する。上流更新に伴い設計・互換性が大きく変わる場合は影響に応じて再評価する。
+- Major更新ではMinor/Patchを、Minor更新ではPatchを0に戻す。コミットメッセージのtypeによって自動採番しない。
+- 開発版のversionは開発時点の予定であり、正式Releaseのversionを拘束しない。
+- 複数変更を一つのReleaseに含める場合は、そのRelease全体の変更規模と影響で判断する。
+
 - 正式版 `vX.Y.Z` は通常のGitHub Releaseとし、Draft / Pre-releaseはOFF
 - `v0.x` であること自体はPre-releaseと同義ではない
 - 外部検証が必要なRC / betaは `vX.Y.Z-rc.1` 等の別tagでPre-releaseとして公開可能
