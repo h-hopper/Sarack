@@ -190,7 +190,9 @@ Windowsで12 / 13 / 14 / 16 pxを比較した結果、12～13 pxではHinted版�
 
 ### Nerd Font
 
-追加 glyph が必要な用途に限り、Mono / Term の基本 family と分離した variant として扱います。
+Sarack 本体には Nerd Fonts のアイコン glyph を収録しません。アイコンが必要な用途では、公式 Symbols Nerd Font Mono を第2候補（フォールバック）に指定する構成を推奨します（設定方法は [NERD-FONTS.md](NERD-FONTS.md)）。
+
+理由は次の通りです。Sarack 本体は約58,000 glyph を持ち、TrueType の上限（65,535）までの残枠では Nerd Fonts のアイコン群（Material Design 等を含む）を収録しきれません。また、アイコン収録版を全16書体へ展開すると配布容量が大きく増え、配布サイズを抑える方針とも合いません。フォールバック構成なら Sarack 側は無改変で、アイコンの更新にも利用者側で独立に追随できます。
 
 ## HackGen の位置づけ
 

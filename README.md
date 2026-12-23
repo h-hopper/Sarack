@@ -46,7 +46,7 @@ Sarack v0.1.1の実TTFをレンダリングした見本です。
 
 `HS` は **Hidden Space** を表します。標準の `Sarack Mono` / `Sarack Term` は全角スペース可視版です。
 
-`Term` は **Nerd Font を意味しません**。現行の `Sarack Term` / `Sarack Term HS` に Nerd Fonts の追加アイコンglyphは含まれていません。
+`Term` は **Nerd Font を意味しません**。現行の `Sarack Term` / `Sarack Term HS` に Nerd Fonts の追加アイコンglyphは含まれていません。アイコンが必要な場合は、公式 Symbols Nerd Font Mono を第2候補に指定する推奨構成があります（[Nerd Fonts アイコンの表示](docs/NERD-FONTS.md)）。
 
 ### PuTTYでの設定
 
@@ -81,6 +81,7 @@ Sarack v0.1.1の実TTFをレンダリングした見本です。
 ## ドキュメント
 
 - [設計仕様](https://github.com/h-hopper/Sarack/blob/main/docs/DESIGN.md) — 字形構成、具体的な補正値、設計方針
+- [Nerd Fonts アイコンの表示](docs/NERD-FONTS.md) — 公式 Symbols Nerd Font Mono を第2候補に指定する推奨構成と環境別設定方法
 - [ビルド手順](https://github.com/h-hopper/Sarack/blob/main/docs/BUILD.md) — 再現ビルド、入力バージョン、CI
 - [Releaseチェックリスト](https://github.com/h-hopper/Sarack/blob/main/docs/RELEASE.md) — Release前後の確認事項
 - [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) — 上流プロジェクトとengineering referenceの由来
@@ -114,4 +115,4 @@ Sarack は **OpenAIのChatGPTによる大幅な開発支援**を受けていま�
 
 ## 今後の予定
 
-- Nerd Fonts variantの追加を必要性を確認しながら検討
+- Nerd Fonts アイコンは Sarack 本体へ収録せず、公式 Symbols Nerd Font Mono を第2候補に指定する構成を推奨方針とします（[案内](docs/NERD-FONTS.md)）
